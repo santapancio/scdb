@@ -1,14 +1,17 @@
 responsabilidades:
-  - "realizar los bumps de [[servidor-discord]] en Disboard"
+  - "contribuir a mantener la visibilidad de [[servidor-discord]] mediante bumps en Disboard"
 
 especificaciones:
-  - "usar /bump en el bot de Disboard cada 2 horas, porque ese es su cooldown"
-  - "el compromiso se mantiene mientras sea razonable y posible cumplirlo; no requiere vigilancia ni disponibilidad constante"
+  - "usar /bump en el bot de Disboard cuando se desee o sea conveniente, respetando su cooldown de 2 horas"
+  - "no requiere compromiso de tiempo, frecuencia mínima ni vigilancia constante"
 
 detalle: >
+  encargado de realizar los bumps de [[servidor-discord]] en Disboard
   subdelegación de [[administrador-general-sc]]
+  rol de baja exigencia pensado para varias personas, de manera que cualquiera pueda contribuir cuando esté disponible y la tarea no dependa de una persona en particular
 
 trabajo-asignado:
   - "[[trabajo-bump-discord-arqui]]"
+  - "[[trabajo-bump-discord-santa]]"
 
 subdelegaciones:

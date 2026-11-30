@@ -1,0 +1,15 @@
+detalle: >
+  trabajo de Santa
+  contribución voluntaria a [[encargado-bump-discord]]
+  usar /bump en el bot de Disboard cuando esté disponible, respetando su cooldown
+
+estado: "asignado"
+
+propiedad: "no aplica"
+
+control: "Santa"
+
+operacion-asignacion: "[[encargado-bump-discord]]"
+
+etiquetas:
+  - "trabajo"
