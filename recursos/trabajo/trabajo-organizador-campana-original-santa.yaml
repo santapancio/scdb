@@ -1,0 +1,14 @@
+detalle: >
+  trabajo de Santa
+  comprometido a desarrollar, hostear y administrar la campaña Santa Cruzada Original de Barotrauma [[campana-santa-cruzada-original.yaml]]
+
+estado: "asignado"
+
+propiedad: "no aplica"
+
+control: "Santa"
+
+operacion-asignacion: "[[organizador-campana-inmersion-absoluta]]"
+
+etiquetas:
+  - "trabajo"
