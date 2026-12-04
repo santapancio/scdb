@@ -1,12 +1,11 @@
 responsabilidades:
-  - "contribuir a mantener la visibilidad de [[servidor-discord]] mediante bumps en Disboard"
+  - "contribuir a mantener la visibilidad de [[servidor-discord]] mediante bumps y cosas similares para distintas plataformas de listados de servidores de Discord públicos"
 
 especificaciones:
-  - "usar /bump en el bot de Disboard cuando se desee o sea conveniente, respetando su cooldown de 2 horas"
   - "no requiere compromiso de tiempo, frecuencia mínima ni vigilancia constante"
+  - "el servidor de discord tiene canales internos para este tipo de propósitos; usar uno de ellos"
 
 detalle: >
-  encargado de realizar los bumps de [[servidor-discord]] en Disboard
   subdelegación de [[administrador-general-sc]]
   rol de baja exigencia pensado para varias personas, de manera que cualquiera pueda contribuir cuando esté disponible y la tarea no dependa de una persona en particular
 
