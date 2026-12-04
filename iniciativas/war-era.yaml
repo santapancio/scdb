@@ -1,6 +1,6 @@
 detalle: >
   presencia organizada de SC en War Era
-  incluye la unidad militar [[santa-cruzada-1]] y el partido político argentino [[santa-cruzada-argentina]]
+  incluye el partido político argentino [[santa-cruzada-argentina]] y las unidades militares [[santa-cruzada-alfa]] y [[santa-cruzada-beta]]
   los miembros se registran utilizando un código de referido común para obtener dinero gratuito dentro del juego
   actualmente bajo [[administrador-general-sc]]
 
@@ -12,4 +12,5 @@ etiquetas:
 
 sub-iniciativas:
   - "[[santa-cruzada-argentina]]"
-  - "[[santa-cruzada-1]]"
+  - "[[santa-cruzada-alfa]]"
+  - "[[santa-cruzada-beta]]"
