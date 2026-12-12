@@ -1,13 +1,12 @@
 detalle: >
-  subsistema de personas y grupos de [[scdb]]
-  su implementación está en desarrollo
+  subsistema diseñado de personas y grupos de [[scdb]]
+  todavía no implementado
   repositorio dedicado: [[scdb-personas-privado]]
 
-estado: "en desarrollo"
+estado: "lista de espera"
 
 etiquetas:
   - "información"
   - "infraestructura"
 
 sub-iniciativas:
-  - "[[scdb-personas-privado]]"
